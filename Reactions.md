@@ -1,6 +1,6 @@
 Here is a list of the standard reactions in Ba
 
-*[List May Be Incomplete As More Are Added, See `?ba usage_stats`.]*
+*[List may be incomplete as more are added]*
 
 # Base reactions
 
